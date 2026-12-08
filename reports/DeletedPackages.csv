@@ -58380,3 +58380,13 @@ CommitTimestamp,Id,Version
 2026-12-04T16:59:18.4355707+00:00,Radzen.Factory.Analyzers,0.3.11
 2026-12-06T15:31:52.4410454+00:00,win-acme,2.4.1.2444
 2026-12-06T15:37:19.0572551+00:00,win-acme,2.4.1.2444
+2026-12-08T06:51:43.6745504+00:00,StarMicronics.CloudPRNT-Utility,3.0.0
+2026-12-08T06:53:27.0407382+00:00,StarMicronics.CloudPRNT-Utility,3.0.0
+2026-12-08T08:48:34.1126758+00:00,StarMicronics.CloudPRNT-Utility,3.0.0
+2026-12-08T09:00:32.0957091+00:00,StarMicronics.StarDocumentMarkup-Utility,3.0.0
+2026-12-08T10:06:45.6647261+00:00,DocuVieware.runtimes.macos,3.4.13.2
+2026-12-08T10:06:45.6647261+00:00,DocuVieware.runtimes.windows,3.4.13.2
+2026-12-08T10:06:45.6647261+00:00,GdPicture.runtimes.linux,14.4.13.2
+2026-12-08T10:06:45.6647261+00:00,GdPicture.runtimes.macos,14.4.13.2
+2026-12-08T10:08:01.1199166+00:00,GdPicture.runtimes.windows,14.4.13.2
+2026-12-08T13:11:17.4927459+00:00,NanoYaml,0.2.0
