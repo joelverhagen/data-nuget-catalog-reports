@@ -58423,3 +58423,8 @@ CommitTimestamp,Id,Version
 2026-12-11T01:55:23.4901802+00:00,HCL.AppScan.IAST.NetCore.Azure.SiteExtension,1.17.6
 2026-12-11T04:08:45.2024315+00:00,Trimble.Connect.Client,2.8.12
 2026-12-11T05:24:21.2398638+00:00,Trimble.Connect.Client,2.8.12
+2026-12-11T16:49:09.6932330+00:00,nanoFramework.Tools.MetadataProcessor.CLI,4.0.0-preview.146
+2026-12-11T16:49:09.6932330+00:00,nanoFramework.Tools.MetadataProcessor.MsBuildTask,4.0.0-preview.146
+2026-12-12T01:29:03.2866600+00:00,WpfLens.Mcp,0.25.0
+2026-12-12T01:53:35.9568491+00:00,B4n1Audit,0.3.3
+2026-12-12T01:56:37.2055232+00:00,Gosf.Input.Automation,0.3.0
