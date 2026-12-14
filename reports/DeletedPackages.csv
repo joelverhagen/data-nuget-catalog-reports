@@ -58437,3 +58437,6 @@ CommitTimestamp,Id,Version
 2026-12-13T10:33:53.0742459+00:00,NepaliPanchanga,1.2.1
 2026-12-13T10:35:02.1516149+00:00,NepaliPanchanga,1.2.0
 2026-12-13T10:35:02.1516149+00:00,NepaliPanchanga,2.0.0
+2026-12-14T05:14:15.6750243+00:00,NepaliCalendar.Widget.Contracts,1.0.0
+2026-12-14T14:33:28.6936029+00:00,Trimble.Connect.Client,2.8.12
+2026-12-14T15:12:54.7820160+00:00,Trimble.SQLite,2.1.2
